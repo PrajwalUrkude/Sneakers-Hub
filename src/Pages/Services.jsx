@@ -14,7 +14,7 @@ import cust from "../img/cust.png";
 import bard from "../img/bard.png";
 import nik from "../img/nik.png";
 import adid from "../img/adid.png";
-import puma from "../img/puma.png";
+import Puma from "../img/Puma.png";
 import skech from "../img/skech.png";
 import reebok from "../img/reebok.jpeg";
 import fila from "../img/fila.jpeg";
@@ -176,7 +176,7 @@ const Services = () => {
           />
           <img
             className="h-25 w-35 bg-white rounded-xl p-4"
-            src={puma}
+            src={Puma}
             alt=""
           />
           <img
@@ -236,7 +236,7 @@ const Services = () => {
           <img src={yout} alt="" />
         </div>
         <p className="font-semibold text-sm text-white">
-          2026 BrandsVilla. All rights reserved.{" "}
+          2026 BrandsVilla. All rights reserved.
         </p>
       </div>
     </>
