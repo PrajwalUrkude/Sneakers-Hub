@@ -1,5 +1,5 @@
 import Section1 from "../components/Section1/Section1";
-import Section2 from "../components/Section2/content1";
+import Section2 from "../components/Section2/Content1";
 
 const Home = () => {
   const shoes = [
